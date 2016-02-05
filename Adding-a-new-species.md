@@ -6,7 +6,7 @@
 
 4. Now it is time to insert a new species name! Insert your new species name inside its genus: in a given genus webpage, click on the "Edit" button; then you will find a "add species" button – click on it.
 
-5. The first field inside a "add species" section is "Name" – just click on the "(none)" button, and fill in the species name. When it is done, click on OK. *The best strategy to avoid misspellings is to copy and paste the name from the PDF file.
+5. The first field inside a "add species" section is "Name" – just click on the "(none)" button, and fill in the species name. When it is done, click on OK.
 
 6. If it is a fossil name, there is a box to be checked just below the Status field.
 
