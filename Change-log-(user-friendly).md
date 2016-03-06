@@ -1,4 +1,3 @@
-##Change log (user-friendly)
 [not complete, work in progress]
 
 ###December 2015
