@@ -25,12 +25,11 @@
 * Removed features that are hard to work with (in term of code):
   * Removed add/edit references from the reference picker (add/edit the reference before/after instead) [*](https://github.com/calacademy-research/antcat/commit/604eee89bc25abd9202c579989a5163a5dd6539e)
   * Removed "copy reference" feature [*](https://github.com/calacademy-research/antcat/commit/786d60b0d4e8395816e6a65b7248d2ef91c3897b)
-* Individual change pages are now linked from the change list
+* Individual change pages are now linked from the change list (click the timestamp)
 * Removed gray font color from references with PDFs [*](https://github.com/calacademy-research/antcat/commit/2f1e49e1dd6628a8f24b25e11e7daeac73c7e6f5)
 * Following internal links does not open a new window [*](https://github.com/calacademy-research/antcat/commit/7b230a2db425210cb43983e85f58e77a937d762a)
 * Added a new loading spinner [*](https://github.com/calacademy-research/antcat/commit/4fd057d295be01446e5ad2a6d5641cd72cbeb8bf) *
 * Most create/update/delete actions now displays a notice/warning after success/failure
-* Styled buttons using Twitter Bootstrap [*](https://github.com/calacademy-research/antcat/commit/2f38b192f9a2f14a9f6bcbe94fdf3191d6d42da5) *
 * Display error page on invalid catalog numbers [*](https://github.com/calacademy-research/antcat/commit/365739c5e977b051eb64b3d3a766fc8bf33ac9ab)
 * Split all/unreviewed changes into two different pages [*](https://github.com/calacademy-research/antcat/commit/4aa96a9f64e834d2033f14c43b077fc87f3458ae)
 * Moved most help pages to GitHub's wiki
@@ -42,7 +41,6 @@
   * New responsive menu for mobile/tables/desktop
   * Footer and header not static (it moves with the content instead)
   * Taxon browser
-    * Hidden by default
     * The tribes panel is included in the "main ranks" (replaces show/hide tribes/subgenera)
     * Subgenera are excluded from the main ranks (find them on the genus pages instead)
     * Added checkbox for toggling "show valid only" / "show invalid" (replaces "show/hide unavailable subfamiles")
@@ -50,5 +48,8 @@
 * Name is now a required field for signing up
 * Repaired "Forgot password?" feature
 * Improved "convert to subspecies" database validations ("Taxon to be converted to a subspecies must be of rank species.", "The new parent must be of rank species.", "The new parent must have a genus. [we want to re-enable this, but moving to species incertae sedis in genus/tribe/subfamily/family corrupted the db]", "The new parent must be in the same genus. [avoids db corruptions, to be re-enabled]") [*](https://github.com/calacademy-research/antcat/commit/bcd178f014a45cba6e6652438db73ffab247c873)
-* Show nesting references of references with nestees (on the reference details pages) [*](https://github.com/calacademy-research/antcat/commit/1e918c744ed466ae40a48d6cfde7e19f1ba50450)
+* Reference details page:
+  * Linked nesting reference / nestees [*](https://github.com/calacademy-research/antcat/commit/1e918c744ed466ae40a48d6cfde7e19f1ba50450) [*](https://github.com/calacademy-research/antcat/commit/9def351d4955af7810d8a050bf405b927cdd70c3)
+  * Linked journals [*](https://github.com/calacademy-research/antcat/commit/24965b970c4e3487924b4c5faf5d466a4c261699)
 * Merged the two catalog search results pages [*](https://github.com/calacademy-research/antcat/commit/32496d8ede8aac07f704c26a4c813a167224064a)
+* Added reference search help page [#121](https://github.com/calacademy-research/antcat/issues/121)
