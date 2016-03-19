@@ -18,7 +18,7 @@
 * Added show/edit tooltips
 
 ###February 2016
-* Added API
+* [Added API](http://antcat.org/swagger-ui)
 
 ###March 2016
 * Editing/adding a reference now only sets the reference as the default if "Make default after save?" is checked [*](https://github.com/calacademy-research/antcat/commit/844410f1d761041fba57cf553585d7bbfc99a7f5)
@@ -53,4 +53,10 @@
   * Linked journals [*](https://github.com/calacademy-research/antcat/commit/24965b970c4e3487924b4c5faf5d466a4c261699)
   * Added export reference to Wikipedia feature (journal and book references) [*](https://github.com/calacademy-research/antcat/commit/71f8c6ae2d1cd957c70d705bc6ff479c3c224e64)
 * Merged the two catalog search results pages [*](https://github.com/calacademy-research/antcat/commit/32496d8ede8aac07f704c26a4c813a167224064a)
-* Added reference search help page [#121](https://github.com/calacademy-research/antcat/issues/121)
+* Added [reference search help](http://antcat.org/references/search_help) page [#121](https://github.com/calacademy-research/antcat/issues/121)
+
+
+##### Notes/Legend
+* Most listed changes were made in more than one [commit](https://en.wikipedia.org/wiki/Commit_(version_control)) ("individual code changes"), so it would not make sense to link all of them.
+* Blue asterisk = link to the actual change ("commit") where the bulk of the code was modified, usually contains comments (in particular if a feature was removed).
+* Black asterisk [after a blue one] = indicates that in addition the the linked commit, the listed item was changed in at least one other commit, but it's not linked because it's not very important / lazy.
