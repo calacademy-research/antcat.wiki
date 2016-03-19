@@ -27,7 +27,7 @@
   * Removed "copy reference" feature [*](https://github.com/calacademy-research/antcat/commit/786d60b0d4e8395816e6a65b7248d2ef91c3897b)
 * Individual change pages are now linked from the change list (click the timestamp)
 * Removed gray font color from references with PDFs [*](https://github.com/calacademy-research/antcat/commit/2f1e49e1dd6628a8f24b25e11e7daeac73c7e6f5)
-* Following internal links does not open a new window [*](https://github.com/calacademy-research/antcat/commit/7b230a2db425210cb43983e85f58e77a937d762a)
+* Following internal links does not open a new window [*](https://github.com/calacademy-research/antcat/commit/7b230a2db425210cb43983e85f58e77a937d762a) *
 * Added a new loading spinner [*](https://github.com/calacademy-research/antcat/commit/4fd057d295be01446e5ad2a6d5641cd72cbeb8bf) *
 * Most create/update/delete actions now displays a notice/warning after success/failure
 * Display error page on invalid catalog numbers [*](https://github.com/calacademy-research/antcat/commit/365739c5e977b051eb64b3d3a766fc8bf33ac9ab)
@@ -53,6 +53,7 @@
   * Linked journals [*](https://github.com/calacademy-research/antcat/commit/24965b970c4e3487924b4c5faf5d466a4c261699)
   * Added export reference to Wikipedia feature (journal and book references) [*](https://github.com/calacademy-research/antcat/commit/71f8c6ae2d1cd957c70d705bc6ff479c3c224e64)
 * Merged the two catalog search results pages [*](https://github.com/calacademy-research/antcat/commit/32496d8ede8aac07f704c26a4c813a167224064a)
+* Removed cancel links from the edit taxon/reference forms (see commit for reason) [*](https://github.com/calacademy-research/antcat/commit/6bb9d43716369e84517ec29cc2ed927ae3bef440)
 * Added [reference search help](http://antcat.org/references/search_help) page [#121](https://github.com/calacademy-research/antcat/issues/121)
 
 
