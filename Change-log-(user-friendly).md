@@ -22,7 +22,7 @@
 
 ###March 2016
 * Editing/adding a reference now only sets the reference as the default if "Make default after save?" is checked [*](https://github.com/calacademy-research/antcat/commit/844410f1d761041fba57cf553585d7bbfc99a7f5)
-* Removed features that are hard to work with (in term of code):
+* Removed features that are hard to work with (in term of code): [*](https://github.com/calacademy-research/antcat/commit/378a13684b00510ebf907bc49fbcca50f4e427ca)
   * Removed add/edit references from the reference picker (add/edit the reference before/after instead) [*](https://github.com/calacademy-research/antcat/commit/604eee89bc25abd9202c579989a5163a5dd6539e)
   * Removed "copy reference" feature [*](https://github.com/calacademy-research/antcat/commit/786d60b0d4e8395816e6a65b7248d2ef91c3897b)
 * Individual change pages are now linked from the change list (click the timestamp)
