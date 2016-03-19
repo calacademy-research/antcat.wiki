@@ -1,19 +1,30 @@
-Welcome to the AntCat wiki!
+Welcome to the [AntCat](http://antcat.org/) wiki!
 
-Following are a few tips:
+All wiki pages are linked in the sidebar; listed here by topic:
 
-* Author names should be separated by semicolons. It's not necessary to put a semicolon after the last name, but it doesn't hurt anything.
+***
 
-* To italicize words, surround them with asterisks.
+#### Wiki pages
+##### Help pages
+###### Catalog editing
+* [[Adding a new species]]
+* [[Adding a taxonomic history entry]]
+* [[Bibliography editing guidelines]]
 
-* You don't need to add a period at the end of any field. Periods are added to the output during formatting.
+###### Catalog maintenance
+* [[Editing tooltips]]
 
-* The date (not the year) should be formatted like YYYYMMDD. You can leave off any part you don't know, e.g. YYYYMM.
+##### Misc
+* [[A few tips]] (old)
+* [[Change log (user friendly)]]
 
-* To sort by latest added/updated reference, click the "Changes" link near the top right.
+***
 
-AntCat keeps separate records for references, authors, author names, publishers, places, and journals. You can add, edit, or delete references, but your options for the other records are more limited. When you type in an author name, for instance, AntCat will add it if it doesn't already exist; otherwise, it will use the existing one. Therefore you can't edit an author's name while editing a reference. The reason is that if you change an author's name, AntCat will simply think you're creating a new one, instead of changing the existing one.
+#### Off-wiki pages
+##### Pages in the source code repository
+* [Installation instructions](https://github.com/calacademy-research/antcat/blob/master/INSTALL.md)
+* [Change log (not user-friendly)](https://github.com/calacademy-research/antcat/blob/master/CHANGES.md)
 
-This situation applies to authors, publishers, places, and journals. If you need to change the spelling of an author's name, and have that change apply to all his references, you need to create a new issue on GitHub to we can make the change directly in the database.
-
-At some point, a proper user interface will be added to AntCat to permit editing (and deleting) these records.
+##### Pages on antcat.org
+* [About page](http://antcat.org/about)
+* [API docs](http://antcat.org/swagger-ui)
