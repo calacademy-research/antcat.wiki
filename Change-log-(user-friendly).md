@@ -51,5 +51,6 @@
 * Reference details page:
   * Linked nesting reference / nestees [*](https://github.com/calacademy-research/antcat/commit/1e918c744ed466ae40a48d6cfde7e19f1ba50450) [*](https://github.com/calacademy-research/antcat/commit/9def351d4955af7810d8a050bf405b927cdd70c3)
   * Linked journals [*](https://github.com/calacademy-research/antcat/commit/24965b970c4e3487924b4c5faf5d466a4c261699)
+  * Added export reference to Wikipedia feature (journal and book references) [*](https://github.com/calacademy-research/antcat/commit/71f8c6ae2d1cd957c70d705bc6ff479c3c224e64)
 * Merged the two catalog search results pages [*](https://github.com/calacademy-research/antcat/commit/32496d8ede8aac07f704c26a4c813a167224064a)
 * Added reference search help page [#121](https://github.com/calacademy-research/antcat/issues/121)
