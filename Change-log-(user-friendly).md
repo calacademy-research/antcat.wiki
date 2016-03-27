@@ -55,9 +55,11 @@
 * Merged the two catalog search results pages [*](https://github.com/calacademy-research/antcat/commit/32496d8ede8aac07f704c26a4c813a167224064a)
 * Removed cancel links from the edit taxon/reference forms (see commit for reason) [*](https://github.com/calacademy-research/antcat/commit/6bb9d43716369e84517ec29cc2ed927ae3bef440)
 * Added [reference search help](http://antcat.org/references/search_help) page [#121](https://github.com/calacademy-research/antcat/issues/121)
-
+* Added feedback form ([#124](https://github.com/calacademy-research/antcat/issues/124)):
+  * Anyone can submit feedback (but only editors are allowed to read them, linked from the Editor's Panel)
+  * Submitted feedback is forwarded via email to flagged users (currently only editable from the Admin Dashboard by a superadmin)
 
 ##### Notes/Legend
 * Most listed changes were made in more than one [commit](https://en.wikipedia.org/wiki/Commit_(version_control)) ("individual code changes"), so it would not make sense to link all of them.
 * Blue asterisk = link to the actual change ("commit") where the bulk of the code was modified, usually contains comments (in particular if a feature was removed).
-* Black asterisk [after a blue one] = indicates that in addition the the linked commit, the listed item was changed in at least one other commit, but it's not linked because it's not very important / lazy.
+* Black asterisk [after a blue one] = indicates that in addition the the linked commit, a large share of the changes to the listed item was made in at least one other commit, but it's not linked because it's not very important / lazy.
