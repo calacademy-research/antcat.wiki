@@ -53,11 +53,14 @@
   * Linked journals [*](https://github.com/calacademy-research/antcat/commit/24965b970c4e3487924b4c5faf5d466a4c261699)
   * Added export reference to Wikipedia feature (journal and book references) [*](https://github.com/calacademy-research/antcat/commit/71f8c6ae2d1cd957c70d705bc6ff479c3c224e64)
 * Merged the two catalog search results pages [*](https://github.com/calacademy-research/antcat/commit/32496d8ede8aac07f704c26a4c813a167224064a)
-* Removed cancel links from the edit taxon/reference forms (see commit for reason) [*](https://github.com/calacademy-research/antcat/commit/6bb9d43716369e84517ec29cc2ed927ae3bef440)
+* ~~Removed cancel links from the edit taxon/reference forms (see commit for reason) [*](https://github.com/calacademy-research/antcat/commit/6bb9d43716369e84517ec29cc2ed927ae3bef440)~~ [reverted in *](https://github.com/calacademy-research/antcat/commit/2aff64ea69f649fd03f692470e66c73a95703c5f)
 * Added [reference search help](http://antcat.org/references/search_help) page [#121](https://github.com/calacademy-research/antcat/issues/121)
 * Added feedback form ([#124](https://github.com/calacademy-research/antcat/issues/124)):
   * Anyone can submit feedback (but only editors are allowed to read them, linked from the Editor's Panel)
   * Submitted feedback is forwarded via email to flagged users (currently only editable from the Admin Dashboard by a superadmin)
+
+###March 2016
+* Forms and locality are now hidden when editing tribes [*](https://github.com/calacademy-research/antcat/commit/73126729cec5847ff60bda1a2fa5e0e9e26dfef9)
 
 ##### Notes/Legend
 * Most listed changes were made in more than one [commit](https://en.wikipedia.org/wiki/Commit_(version_control)) ("individual code changes"), so it would not make sense to link all of them.
