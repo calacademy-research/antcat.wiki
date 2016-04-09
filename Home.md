@@ -7,7 +7,7 @@ All wiki pages are linked in the sidebar; listed here by topic:
 #### Wiki pages
 ##### Help pages
 ###### Catalog editing
-* [[Adding a new species]]
+* [[Adding a new taxon]]
 * [[Adding a taxonomic history entry]]
 * [[Bibliography editing guidelines]]
 * [[Known issues]]
