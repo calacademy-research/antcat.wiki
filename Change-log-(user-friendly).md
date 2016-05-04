@@ -69,6 +69,8 @@
 ###2.1 (soon)
 * Feature: Added activity feed, [#131](https://github.com/calacademy-research/antcat/issues/131)
 * Feature: Added open task feature, [#130](https://github.com/calacademy-research/antcat/issues/130)
+* References: Added "New Nested Reference" button, 15157c48ecc6a75f443d84226014180781e4a5ee
+* References: Restored/re-implemented copy reference button, de9e371bc56f6afccd6601af0b020a1c53d05908
 * Scalable taxon browser per [#144](https://github.com/calacademy-research/antcat/issues/144)
 * Added "Add species" link on genus catalog pages, [#146](https://github.com/calacademy-research/antcat/issues/146)
 * Added "Add another Xzy species?" link, [#145](https://github.com/calacademy-research/antcat/issues/145)
