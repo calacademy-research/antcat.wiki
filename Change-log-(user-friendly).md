@@ -20,7 +20,7 @@
 ###February 2016
 * [Added API](http://antcat.org/swagger-ui)
 
-###March 2016
+###2.0 (March/April 2016)
 * Editing/adding a reference now only sets the reference as the default if "Make default after save?" is checked [*](https://github.com/calacademy-research/antcat/commit/844410f1d761041fba57cf553585d7bbfc99a7f5)
 * Removed features that are hard to work with (in term of code): [*](https://github.com/calacademy-research/antcat/commit/378a13684b00510ebf907bc49fbcca50f4e427ca)
   * Removed add/edit references from the reference picker (add/edit the reference before/after instead) [*](https://github.com/calacademy-research/antcat/commit/604eee89bc25abd9202c579989a5163a5dd6539e)
@@ -58,9 +58,20 @@
 * Added feedback form ([#124](https://github.com/calacademy-research/antcat/issues/124)):
   * Anyone can submit feedback (but only editors are allowed to read them, linked from the Editor's Panel)
   * Submitted feedback is forwarded via email to flagged users (currently only editable from the Admin Dashboard by a superadmin)
-
-###March 2016
 * Forms and locality are now hidden when editing tribes [*](https://github.com/calacademy-research/antcat/commit/73126729cec5847ff60bda1a2fa5e0e9e26dfef9)
+
+###2.0.1 (April 2016)
+* Reference search: Restored "Search by author(s)" search box, [#136](https://github.com/calacademy-research/antcat/issues/136)
+* Advanced search: added search field for searching by name (previously only searched in genus names), [#139](https://github.com/calacademy-research/antcat/issues/139)
+* "Quick" search: Added "valid only" checkbox e4a41f195b69ebf56c645e2af23f994a56946c86
+* Taxon form: Hid "Cite Code" and PSW from the taxon form, [#140](https://github.com/calacademy-research/antcat/issues/140)
+
+###2.1 (soon)
+* Feature: Added activity feed, [#131](https://github.com/calacademy-research/antcat/issues/131)
+* Feature: Added open task feature, [#130](https://github.com/calacademy-research/antcat/issues/130)
+* Scalable taxon browser per [#144](https://github.com/calacademy-research/antcat/issues/144)
+* Added "Add species" link on genus catalog pages, [#146](https://github.com/calacademy-research/antcat/issues/146)
+* Added "Add another Xzy species?" link, [#145](https://github.com/calacademy-research/antcat/issues/145)
 
 ##### Notes/Legend
 * Most listed changes were made in more than one [commit](https://en.wikipedia.org/wiki/Commit_(version_control)) ("individual code changes"), so it would not make sense to link all of them.
