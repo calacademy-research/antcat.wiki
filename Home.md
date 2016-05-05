@@ -18,8 +18,7 @@ All wiki pages are linked in the sidebar; listed here by topic:
 ##### Misc
 * [[A few tips]] (old)
 * [[Change log (user friendly)]]
-
-***
+* [Issue thread](https://github.com/calacademy-research/antcat/issues/6) for collecting database maintenance scripts
 
 #### Off-wiki pages
 ##### Pages in the source code repository
