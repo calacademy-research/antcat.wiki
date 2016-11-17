@@ -22,6 +22,7 @@ All wiki pages are linked in the sidebar; listed here by topic:
 ***
 
 ## For developers
+* [Contributing (mini-guide)](https://github.com/calacademy-research/antcat/wiki/Contributing)
 * [[For developers]] - about the database models, ant glossary, etc [WIP]
 * [Installation instructions](https://github.com/calacademy-research/antcat/blob/master/INSTALL.md)
 * [Change log (not user-friendly)](https://github.com/calacademy-research/antcat/blob/master/CHANGES.md)
