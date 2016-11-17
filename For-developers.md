@@ -5,11 +5,11 @@ Work in progress.
 ### Reference models
 Name | Description
 --- | ---
-`ArticleReference` | journal article reference
-`BookReference` | book reference
-`NestedReference` | a reference that is part of a larger work (nested in it) such as a book or article
-`UnknownReference` | called "Other" in the reference form, includes for example online-early articles; should be migrated by editors to one of the other reference types once possible
-`MissingReference` | special case, it's not possible to create new missing references via the GUI; from what I understand, these are incomplete references, most of which were created during the initial import of the Bolton files when the reference could not be identified; for example, a protonym may be referenced to "Forel, 1910", but nothing more is known; special case because 1) we want to be able to find incomplete references, and 2) it's not possible to save references without *eg* year/title
+`ArticleReference` | A journal article reference.
+`BookReference` | A book reference.
+`NestedReference` | A reference that is part of a larger work (nested in it), such as a book or article. All nested references have a `nesting_reference_id`, that points to the parent (the larger work). The other side of the association is called `nestees`.
+`UnknownReference` | Called "Other" in the reference form. This type covers for example online-early articles. References of this type should be migrated by editors to one of the other reference types once possible
+`MissingReference` | Special case. It's not possible to create new missing references via the GUI. These are incomplete references, most of which were created during the initial import of the Bolton files when the reference could not be identified; for example, a protonym may be referenced to "Forel, 1910", but nothing more is known. It is a special case because 1) we want to be able to find incomplete references, and 2) unlike the other types, missing references can be be saved without *eg* year/title.
 
 ### Taxon models
 #### Hierarchy
@@ -32,9 +32,9 @@ Name | Description
 #### Notes on some special cases
 Class | Description
 --- | ---
-`Taxon` | Main class. Taxa at all different levels are saved in the `taxa` table, using Single Table Inheritance (STI).
+`Taxon` | The main class. All taxa at all different levels are saved in the `taxa` table, using Single Table Inheritance (STI).
 `Family` | There's only a single family (Formicidae) in AntCat / ant taxonomy; parts of the code relies on hardcoded values to make this class work. 99% of all taxa in AntCat belong to this family, exceptions include for example *[Syntaphus](http://antcat.org/catalog/429022)* (family Braconidae), which is stored in the database with the `status` "excluded from Formicidae". (TODO explain `family_id: nil` / `incertae_sedis_in`)
-`Subtribe` | Not used; only implemented to accompany `SubtribeName`, which there are a handful references to in taxt items.
+`Subtribe` | This subclass is currently not used; it is only implemented to accompany `SubtribeName`, of which there are a handful references to in taxt items.
 `GenusGroupTaxon` | Superclass of `Genus` and `Subgenus`, not to be confused with "species group" as used in taxonomy.
 `SpeciesGroupTaxon` | Superclass of `Species` and `Subspecies`, not to be confused with "species group" as used in taxonomy.
 
@@ -54,7 +54,7 @@ Ranks that are not used in AntCat: species group, genus group, species complex, 
 
 ### The "virtual" Taxt model
 
-A "taxt" (possibly short for "Taxonomic Text") is a taxonomic entry that looks something like this: `" Section designated to include tribes {tax 429361}"`. This particular example is from the first part of the `headline_notes_taxt` belonging to http://www.antcat.org/catalog/429031. But there is no "Taxt" model -- all taxt fields are plain text fields spread out in multiple tables.
+A "taxt" (possibly short for "Taxonomic Text") is a taxonomic entry that looks something like this: `"Section designated to include tribes {tax 429361}"`. This particular example is from the first part of the `headline_notes_taxt` belonging to http://www.antcat.org/catalog/429031. But there is no "Taxt" model -- all taxt fields are plain text fields spread out in multiple tables.
 
 See this snippet from `lib/antcat_rake_utils.rb` for all models with taxt fields:
 
@@ -72,24 +72,24 @@ models = {
 }
 ```
 
-The taxt items are then parsed by the static class `Taxt` (in `lib/taxt.rb`).
+The taxt items are then parsed by the class `TaxtConverter` (in `lib/taxt_converter.rb`).
 
 Example:
 ```
 # Find first non blank/nil `headline_notes_taxt`, which looks
-# something like this: " Section designated to include tribes {tax 429361}"
+# something like this: "Section designated to include tribes {tax 429361}"
 headline = Taxon.where.not(headline_notes_taxt: ["", nil]).first.headline_notes_taxt 
 
 # Parse, include links
-Taxt.to_string headline # " Section designated to include tribes <a href=\"/catalog/429361\">Melophorini</a>" 
+TaxtConverter[headline].to_html # "Section designated to include tribes <a href=\"/catalog/429361\">Melophorini</a>" 
 
 # or just resolve taxon names without including links
-Taxt.to_display_sentence headline # " Section designated to include tribes Melophorini."
+TaxtConverter[headline].to_text # "Section designated to include tribes Melophorini."
 ```
 
 As you can see in the example, "`{tax 429361}`" refers to a taxon (not another taxt item!). Here are all tags:
 
-Tag | Model | Example | Expanded example (`Taxt.to_string`)
+Tag | Model | Example | Expanded example (`TaxtConverter#to_html`)
 --- | --- | --- | ---
 `tax` | `Taxon` | `{tax 507230}` | `"<a href=\"/catalog/507230\"><i>Colobopsis equus</i></a>" >`
 `nam` | `Name` | `{nam 215455}` | `"<i>Colobopsis aurelianus</i>">`
