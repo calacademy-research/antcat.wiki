@@ -60,13 +60,13 @@
   * Submitted feedback is forwarded via email to flagged users (currently only editable from the Admin Dashboard by a superadmin)
 * Forms and locality are now hidden when editing tribes [*](https://github.com/calacademy-research/antcat/commit/73126729cec5847ff60bda1a2fa5e0e9e26dfef9)
 
-###2.0.1 (April 2016)
+###[2.0.1](https://github.com/calacademy-research/antcat/releases/tag/v2.0.1) (April 2016)
 * Reference search: Restored "Search by author(s)" search box, [#136](https://github.com/calacademy-research/antcat/issues/136)
 * Advanced search: added search field for searching by name (previously only searched in genus names), [#139](https://github.com/calacademy-research/antcat/issues/139)
 * "Quick" search: Added "valid only" checkbox e4a41f195b69ebf56c645e2af23f994a56946c86
 * Taxon form: Hid "Cite Code" and PSW from the taxon form, [#140](https://github.com/calacademy-research/antcat/issues/140)
 
-###2.1 (soon)
+###[2.1](https://github.com/calacademy-research/antcat/releases/tag/2.1) (May 2016)
 * Feature: Added activity feed, [#131](https://github.com/calacademy-research/antcat/issues/131)
 * Feature: Added open task feature, [#130](https://github.com/calacademy-research/antcat/issues/130)
 * References: Added "New Nested Reference" button, 15157c48ecc6a75f443d84226014180781e4a5ee
@@ -74,6 +74,32 @@
 * Scalable taxon browser per [#144](https://github.com/calacademy-research/antcat/issues/144)
 * Added "Add species" link on genus catalog pages, [#146](https://github.com/calacademy-research/antcat/issues/146)
 * Added "Add another Xzy species?" link, [#145](https://github.com/calacademy-research/antcat/issues/145)
+
+###2.2 (November 2016)
+##### New features
+
+* Site notices: for making announcement to logged in users.
+* [Database scripts](http://antcat.org/database_scripts): for quickly creating scripts such as for finding [valid taxa with non-valid parents](http://antcat.org/database_scripts/valid_taxa_with_non_valid_parents). It is linked from the Editor's Panel.
+* User pages: clicking on an editor's name now takes you to their user page, where you can see their most recent catalog changes and most recent comments. You can visit your own user page by clicking on your name in the header.
+*  [Wikipedia tools](http://antcat.org/catalog/429161/wikipedia): hidden page (it's not liked from anywhere) for Wikipedia editors. Find it by appending "/wikipedia" to any catalog page.
+
+##### New minor features
+
+* [Browse comments](http://antcat.org/comments): new a page for browsing all comments in chronological order. It is linked from the Editor's Panel ("see more" next to "Most recent comments").
+* [Emailing users](http://antcat.org/users/emails): editor's can generate a list of all users' emails. Linked from the users page and Editor's Panel.
+* [Advanced search](http://antcat.org/catalog/search): added functionality for searching for taxa described between two years.
+
+##### Removed features
+
+* The 'replace missing references' feature has been removed because it was broken, and quite possibly not being used.
+
+##### Changes/fixes
+
+* The Editor's panel now lists the most recent user activity from the feed and most recent comments.
+* Tons of performance improvements. Most of these have no visible effects, but exceptions include: the main page shows less content, and catalog pages defaults to only showing statistics of valid children.
+* All the redundant curly braces that you might have seen in taxt items have been removed.
+
+---
 
 ##### Notes/Legend
 * Most listed changes were made in more than one [commit](https://en.wikipedia.org/wiki/Commit_(version_control)) ("individual code changes"), so it would not make sense to link all of them.
