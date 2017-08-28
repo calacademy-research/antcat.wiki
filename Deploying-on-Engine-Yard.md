@@ -1,0 +1,44 @@
+**_Warning: very incomplete guide_**
+
+* Login here: https://cloud.engineyard.com/
+* Add your `ssh` key if it's the first time.
+
+### Spin up a new instance
+* Boot indle machine (`t2_1` or `t2_2`)
+* Boot button --> `Custom Configuration radio option`
+
+
+##### Application Instance
+* Number of instances to add: `2`
+* Instance size: `t2.small - General Purpose (T2) Small`
+
+##### Database
+* Database EBS Volumes will not be encrypted
+* Instance size: `t2.small - General Purpose (T2) Small`
+
+##### Other
+* Then pretty much leave most things alone
+* Click Boot-ish and wait ~25 minutes
+
+### Solr
+##### Start/reindex Solr
+This is required after deploying on a new instance. You need to do this on both application servers, since the Solrs does not share any files (it's on the TODO to setup a symlinked subdir).
+
+```sh
+cd /data/antcat/current
+RAILS_ENV=production bundle exec rake sunspot:solr:start
+RAILS_ENV=production bundle exec rake sunspot:solr:reindex
+```
+
+If autocompletion in the reference search box doesn't work, then you probably need to start Solr. Usually it's not required to start/reindex Solr after re-deploying, but sometimes Solr's pid files become stale. When this happens, reference autocompletion may work, but saving references (will makes Solr index/reindex them) will not work.
+
+This message will be shown when trying to `rake sunspot:solr:reindex` and the pid is stale:
+
+```
+Error - RSolr::Error::Http - 500 Internal Server Error - retrying...
+Error - RSolr::Error::Http - 500 Internal Server Error - ignoring...
+Error - RSolr::Error::Http - 500 Internal Server Error - retrying...
+Error - RSolr::Error::Http - 500 Internal Server Error - ignoring...
+```
+
+To fix it: `ps aux | grep solr`, find the pid, and `kill <pid>`. And then start Solr.
