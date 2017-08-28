@@ -20,6 +20,11 @@
 * Then pretty much leave most things alone
 * Click Boot-ish and wait ~25 minutes
 
+### Checklist
+* Make sure Solr is working.
+* Migrate the IP address to the new instance if you decide to use the second instance instead of re-deploying to the current.
+* Terminate instance after testing/switching to a new instance.
+
 ### Solr
 ##### Start/reindex Solr
 This is required after deploying on a new instance. You need to do this on both application servers, since the Solrs does not share any files (it's on the TODO to setup a symlinked subdir).
