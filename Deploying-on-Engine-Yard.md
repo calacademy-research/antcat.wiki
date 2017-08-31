@@ -21,6 +21,7 @@
 * Click Boot-ish and wait ~25 minutes
 
 ### Checklist
+* Tag the release before deploying (because it's shown on the about page).
 * Make sure Solr is working.
 * Migrate the IP address to the new instance if you decide to use the second instance instead of re-deploying to the current.
 * Terminate instance after testing/switching to a new instance.
