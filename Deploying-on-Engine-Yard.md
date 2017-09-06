@@ -48,3 +48,5 @@ Error - RSolr::Error::Http - 500 Internal Server Error - ignoring...
 ```
 
 To fix it: `ps aux | grep solr`, find the pid, and `kill <pid>`. And then start Solr.
+
+This reference can be used for testing purposes: http://antcat.org/references/143068.
