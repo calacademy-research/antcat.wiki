@@ -29,3 +29,4 @@ All wiki pages are linked in the sidebar; listed here by topic:
 * [Issue thread](https://github.com/calacademy-research/antcat/issues/6) for collecting database maintenance scripts
 * [API docs](http://antcat.org/swagger-ui)
 * [[Deploying on Engine Yard]]
+* [[Removed code (for developers, mainly)]]
