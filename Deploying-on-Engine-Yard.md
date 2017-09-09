@@ -7,6 +7,7 @@
 
 ### Checklist
 #### Before deploying
+* Recommended: save a db dump (click on the active instance, "Database backups").
 * Spin up a new instance for testing the new release.
 * Tag the release (because it's shown on the about page).
 
