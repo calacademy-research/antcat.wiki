@@ -3,10 +3,23 @@
 * Login here: https://cloud.engineyard.com/
 * Add your `ssh` key if it's the first time.
 
+---
+
+### Checklist
+#### Before deploying
+* Spin up a new instance for testing the new release.
+* Tag the release (because it's shown on the about page).
+
+#### After deploying
+* Make sure Solr is working.
+* Migrate the IP address to the new instance if you decide to use the second instance instead of re-deploying to the current.
+* Terminate instance after testing/switching to a new instance.
+
+---
+
 ### Spin up a new instance
 * Boot indle machine (`t2_1` or `t2_2`)
 * Boot button --> `Custom Configuration radio option`
-
 
 ##### Application Instance
 * Number of instances to add: `2`
@@ -20,11 +33,7 @@
 * Then pretty much leave most things alone
 * Click Boot-ish and wait ~25 minutes
 
-### Checklist
-* Tag the release before deploying (because it's shown on the about page).
-* Make sure Solr is working.
-* Migrate the IP address to the new instance if you decide to use the second instance instead of re-deploying to the current.
-* Terminate instance after testing/switching to a new instance.
+---
 
 ### Solr
 ##### Start/reindex Solr
