@@ -13,8 +13,21 @@
 
 #### After deploying
 * Make sure Solr is working.
+* Create and publish a site notice for the release.
 * Migrate the IP address to the new instance if you decide to use the second instance instead of re-deploying to the current.
 * Terminate instance after testing/switching to a new instance.
+
+#### TODO checklist suitable for PRs
+```
+##### TODO
+
+- [ ] Merge to `master`
+- [ ] Draft site notice
+- [ ] Tag release
+- [ ] Deploy to live
+- [ ] Make sure Solr is working
+- [ ] Add site notice
+```
 
 ---
 
