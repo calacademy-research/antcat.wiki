@@ -20,9 +20,9 @@
 #### TODO checklist suitable for PRs
 ```
 ##### TODO
-
-- [ ] Merge to `master`
+- [ ] Download db dump
 - [ ] Draft site notice
+- [ ] Merge to `master`
 - [ ] Tag release
 - [ ] Deploy to live
 - [ ] Make sure Solr is working
