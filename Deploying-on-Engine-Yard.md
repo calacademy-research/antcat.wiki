@@ -29,6 +29,28 @@
 - [ ] Add site notice
 ```
 
+#### Site notice draft template
+```
+Site notice draft
+
+---
+
+Title... (AntCat Z.z.z)
+
+##### Changes and new features
+
+* Added .... (%github).
+
+##### New database scripts
+
+* [zzz](/database_scripts/zzz) (%github).
+
+
+##### Tech changes
+
+* ... (%github)
+```
+
 ---
 
 ### Spin up a new instance
