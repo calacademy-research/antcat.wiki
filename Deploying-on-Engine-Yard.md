@@ -95,3 +95,8 @@ Error - RSolr::Error::Http - 500 Internal Server Error - ignoring...
 To fix it: `ps aux | grep solr`, find the pid, and `kill <pid>`. And then start Solr.
 
 This reference can be used for testing purposes: http://antcat.org/references/143068.
+
+### SSH
+
+How to fix `WARNING: POSSIBLE DNS SPOOFING DETECTED!`:
+* Read [ey-docs/ssh-troubleshooting](https://github.com/engineyard/ey-docs/blob/master/pages/ssh-troubleshooting.md) and run `ssh-keygen -R <hostname>`.
