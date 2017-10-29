@@ -100,3 +100,20 @@ This reference can be used for testing purposes: http://antcat.org/references/14
 
 How to fix `WARNING: POSSIBLE DNS SPOOFING DETECTED!`:
 * Read [ey-docs/ssh-troubleshooting](https://github.com/engineyard/ey-docs/blob/master/pages/ssh-troubleshooting.md) and run `ssh-keygen -R <hostname>`.
+
+### Importing a db dump to staging
+
+Download db dump and set env variables:
+```sh
+DB_SERVER=.....compute.amazonaws.com
+DB_DUMP_FILE=......sql.gz
+```
+
+Upload and extract; drop database, re-create it and import the dump:
+```sh
+scp $DB_DUMP_FILE deploy@$DB_SERVER:/tmp
+
+ssh deploy@$DB_SERVER 'mysql -u root -e "DROP DATABASE antcat;"'
+ssh deploy@$DB_SERVER 'mysql -u root -e "CREATE DATABASE antcat;"'
+ssh deploy@$DB_SERVER "zcat /tmp/$DB_DUMP_FILE | mysql -u root antcat"
+```
