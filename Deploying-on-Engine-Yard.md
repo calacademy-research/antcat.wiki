@@ -1,5 +1,3 @@
-**_Warning: very incomplete guide_**
-
 * Login here: https://cloud.engineyard.com/
 * Add your `ssh` key if it's the first time.
 
@@ -12,6 +10,7 @@
 * Tag the release (because it's shown on the about page).
 
 #### After deploying
+* Run data migrations if required (`bundle exec rake data:migrate`)
 * Make sure Solr is working.
 * Create and publish a site notice for the release.
 * Migrate the IP address to the new instance if you decide to use the second instance instead of re-deploying to the current.
@@ -25,6 +24,7 @@
 - [ ] Merge to `master`
 - [ ] Tag release
 - [ ] Deploy to live
+- [ ] Run data migrations if required
 - [ ] Make sure Solr is working
 - [ ] Add site notice
 ```
