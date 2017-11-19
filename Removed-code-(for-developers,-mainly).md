@@ -21,3 +21,4 @@ See also https://github.com/calacademy-research/antcat/wiki/Change-log-%28user-f
 * [Task completed] Removed HOL database tables in 62091524b8bdb956f6730f1f9893bc57ab06cfc0; data was migrated to `Taxon` in 529c73b2f8b03173647b5c5325a31890e1a2dfc5. We can use any 2016 db dump from before November 8 if we need to recreate. Related issues: #98.
 * Removed 'replace missing references' feature. Likely unused (and dangerous) code that did not work as intended. 2797f52abf0d105a000c8ceaf0294105c53a1b80.
 * Drop `antwiki_valid_taxa` [#239](https://github.com/calacademy-research/antcat/pull/239)
+* Remove old static files (screencasts and design subdirs) [#340](https://github.com/calacademy-research/antcat/pull/340)
