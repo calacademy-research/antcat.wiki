@@ -101,13 +101,15 @@ Converting all this to a proper model has been on the TODO for ages, but this is
 
 ## Language
 ### Uncountable/irregular nouns
-Singular | Plural
---- | --- | ---
-taxon | taxa
-genus | genera
-subgenus | subgenera
-species | species
-subspecies | subspecies
+
+
+| Singular   | Plural     |
+| ---------- | ---------- |
+| taxon      | taxa       |  
+| genus      | genera     |
+| subgenus   | subgenera  |
+| species    | species    |
+| subspecies | subspecies |
 
 ### Glossary
 Word | Explanation
