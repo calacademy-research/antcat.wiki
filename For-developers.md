@@ -11,23 +11,25 @@ Name | Description
 `UnknownReference` | Called "Other" in the reference form. This type covers for example online-early articles. References of this type should be migrated by editors to one of the other reference types once possible
 `MissingReference` | Special case. It's not possible to create new missing references via the GUI. These are incomplete references, most of which were created during the initial import of the Bolton files when the reference could not be identified; for example, a protonym may be referenced to "Forel, 1910", but nothing more is known. It is a special case because 1) we want to be able to find incomplete references, and 2) unlike the other types, missing references can be be saved without *eg* year/title.
 
-### Taxon models
-#### Hierarchy
-* Taxon*
+### `Taxon` models
+#### Hierarchy<sup>1</sup>
+* Taxon<sup>2</sup>
   * Family
   * Subfamily
   * Tribe
-  * Subtribe**
-  * GenusGroupTaxon*
+  * Subtribe<sup>3</sup>
+  * GenusGroupTaxon<sup>2</sup>
     * Genus
-    * Subgenus**
-  * SpeciesGroupTaxon*
+    * Subgenus<sup>3</sup>
+  * SpeciesGroupTaxon<sup>2</sup>
     * Species
     * Subspecies
 
-<sub>* abstract class (or rather "abstract-ish" class, since it's not enforced by the code)</sub>
+<sub><sup>1</sup> indentation indicates subclassing</sub>
 
-<sub>** outside of the "main progression"</sub>
+<sub><sup>2</sup> abstract class (or rather "abstract-ish", since it's not enforced by the code)</sub>
+
+<sub><sup>3</sup> outside of the "main progression"</sub>
 
 #### Notes on some special cases
 Class | Description
