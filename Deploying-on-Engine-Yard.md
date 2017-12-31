@@ -120,3 +120,25 @@ ssh deploy@$DB_SERVER 'mysql -u root -e "DROP DATABASE antcat;"'
 ssh deploy@$DB_SERVER 'mysql -u root -e "CREATE DATABASE antcat;"'
 ssh deploy@$DB_SERVER "zcat /tmp/$DB_DUMP_FILE | mysql -u root antcat"
 ```
+
+### Switching production environment
+
+#### Copy data to new production db
+
+```
+# ...
+```
+
+#### Put up maintenance page
+
+* 'Select Maintenance Action': 'Enable Maintenance Mode'
+* 'Select Application for Maintenance': 'All Applications in Environment'
+* Click 'Update'
+
+#### Migrate IP
+
+From the Engine Yard Dashboard: 'Tools' -> 'IP Addresses' -> 'IP Migration Assistant'
+
+* 'Select Source Environment': Select live IP in the 'Source' column (should be `54.68.32.9`, check with `nslookup antcat.org`)
+* 'Select Destination Environment': Select new production environment in the 'Destination' column
+* Click 'Migrate'
