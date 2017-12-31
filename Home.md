@@ -17,7 +17,7 @@ All wiki pages are linked in the sidebar; listed here by topic:
 
 ##### Misc
 * [[A few tips]] (old)
-* [[Change log (user friendly)]]
+* [[Change log (user friendly)]] (deprecated)
 
 ***
 
