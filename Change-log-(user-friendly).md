@@ -1,6 +1,6 @@
-[not complete, work in progress]
+**Note: This page has been deprecated by the site notice feature on the live site.**
 
-###December 2015
+### December 2015
 * Improved references search:
   * Added keyword search (example "author:fisher year:2014-2015")
   * Allow fulltext author search
@@ -14,13 +14,13 @@
   * For finding all tags, eg {ref 133005}, that are referred to but doesn't exist (and search deleted items / show affected taxa)
   * Find and repair double/redundant curly braces in taxt fields
 
-###January 2016
+### January 2016
 * Added show/edit tooltips
 
-###February 2016
+### February 2016
 * [Added API](http://antcat.org/swagger-ui)
 
-###2.0 (March/April 2016)
+### 2.0 (March/April 2016)
 * Editing/adding a reference now only sets the reference as the default if "Make default after save?" is checked [*](https://github.com/calacademy-research/antcat/commit/844410f1d761041fba57cf553585d7bbfc99a7f5)
 * Removed features that are hard to work with (in term of code): [*](https://github.com/calacademy-research/antcat/commit/378a13684b00510ebf907bc49fbcca50f4e427ca)
   * Removed add/edit references from the reference picker (add/edit the reference before/after instead) [*](https://github.com/calacademy-research/antcat/commit/604eee89bc25abd9202c579989a5163a5dd6539e)
@@ -60,7 +60,7 @@
   * Submitted feedback is forwarded via email to flagged users (currently only editable from the Admin Dashboard by a superadmin)
 * Forms and locality are now hidden when editing tribes [*](https://github.com/calacademy-research/antcat/commit/73126729cec5847ff60bda1a2fa5e0e9e26dfef9)
 
-###[2.0.1](https://github.com/calacademy-research/antcat/releases/tag/v2.0.1) (April 2016)
+### [2.0.1](https://github.com/calacademy-research/antcat/releases/tag/v2.0.1) (April 2016)
 * Reference search: Restored "Search by author(s)" search box, [#136](https://github.com/calacademy-research/antcat/issues/136)
 * Advanced search: added search field for searching by name (previously only searched in genus names), [#139](https://github.com/calacademy-research/antcat/issues/139)
 * "Quick" search: Added "valid only" checkbox e4a41f195b69ebf56c645e2af23f994a56946c86
@@ -75,7 +75,7 @@
 * Added "Add species" link on genus catalog pages, [#146](https://github.com/calacademy-research/antcat/issues/146)
 * Added "Add another Xzy species?" link, [#145](https://github.com/calacademy-research/antcat/issues/145)
 
-###2.2 (November 2016)
+### 2.2 (November 2016)
 ##### New features
 
 * Site notices: for making announcement to logged in users.
