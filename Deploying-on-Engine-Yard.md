@@ -35,11 +35,11 @@ Site notice draft
 
 ---
 
-Title... (AntCat Z.z.z)
+Title (AntCat Z.z.z)
 
 ##### Changes and new features
 
-* Added .... (%github).
+* Zzz (%github).
 
 ##### New database scripts
 
@@ -48,7 +48,7 @@ Title... (AntCat Z.z.z)
 
 ##### Tech changes
 
-* ... (%github)
+* Zzz (%github)
 ```
 
 ---
