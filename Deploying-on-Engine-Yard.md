@@ -39,11 +39,13 @@ Title (AntCat Z.z.z)
 
 ##### Changes and new features
 
-* Zzz (%github).
+* Zzz (%github)
+* Zzz (%github)
+* Zzz (%github)
 
 ##### New database scripts
 
-* [zzz](/database_scripts/zzz) (%github).
+* [zzz](/database_scripts/zzz) (%github)
 
 
 ##### Tech changes
