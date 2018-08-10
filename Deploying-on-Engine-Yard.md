@@ -25,7 +25,7 @@
 - [ ] Tag release
 - [ ] Deploy to live
 - [ ] Run data migrations if required
-- [ ] Make sure Solr is working
+- [ ] Make sure Solr is working ([test reference](http://antcat.org/references/143068/edit))
 - [ ] Add site notice
 ```
 
