@@ -137,3 +137,22 @@ There are few "descriptive rank abbreviations" (I don't know the word for this) 
 
 - *Acantholepis capensis* var. *canescens*
 - *Acromyrmex balzani* subsp. *myersi*
+
+### Forms
+
+* [alate](https://en.wikipedia.org/wiki/Alate) = winged
+* dealate = without wings
+* [ergatoid](https://en.wikipedia.org/wiki/Ergatoid) = wingless reproductive adult ant, anatomically intermediate in form between workers and winged queens or males
+
+Abreviations | Meaning
+--- | ---
+w. | worker
+q. | queen
+dq. | dealate queen
+aq. | alate queen
+eq.. | ergatoid queen
+m. | male
+l. | larvae
+k. | ??? (maybe karyotype)
+s. | soldier
+q.m. | queen, male
