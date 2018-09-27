@@ -118,12 +118,12 @@ Converting all this to a proper model has been on the TODO for ages, but this is
 
 | Word | Explanation | Wikipedia |
 | ---- | ----------- | --------- |
-| *Nomen nudum*    | [Latin for "naked name"; plural *nomina nuda*], type of invalid name | [*Nomen nudum*](https://en.wikipedia.org/wiki/Nomen_nudum) |
-| *Incertae sedis* | [Latin for "of uncertain placement"], denotes taxa whose relationship with others is unknown or undecided | [*Incertae sedis*](https://en.wikipedia.org/wiki/Incertae_sedis) |
-| Homonym          | A name for a taxon that is identical in spelling to another name | [Homonym (biology)](https://en.wikipedia.org/wiki/Homonym_(biology)) |
-| Synonym          | | [Synonym (taxonomy)#Zoology](https://en.wikipedia.org/wiki/Synonym_(taxonomy)#Zoology) |
-| Type locality    | | [Type (biology)#type locality](https://en.wikipedia.org/wiki/Type_(biology)#type_locality) |
-| Valid name       | | [Valid name (zoology](https://en.wikipedia.org/wiki/Valid_name_(zoology)) |
+| *nomen nudum*    | [Latin for "naked name"; plural *nomina nuda*], type of invalid name | [*Nomen nudum*](https://en.wikipedia.org/wiki/Nomen_nudum) |
+| *incertae sedis* | [Latin for "of uncertain placement"], denotes taxa whose relationship with others is unknown or undecided | [*Incertae sedis*](https://en.wikipedia.org/wiki/Incertae_sedis) |
+| homonym          | A name for a taxon that is identical in spelling to another name | [Homonym (biology)](https://en.wikipedia.org/wiki/Homonym_(biology)) |
+| synonym          | | [Synonym (taxonomy)#Zoology](https://en.wikipedia.org/wiki/Synonym_(taxonomy)#Zoology) |
+| type locality    | | [Type (biology)#type locality](https://en.wikipedia.org/wiki/Type_(biology)#type_locality) |
+| valid name       | | [Valid name (zoology](https://en.wikipedia.org/wiki/Valid_name_(zoology)) |
 | ICZN             | International Code of Zoological Nomenclature | [International Code of Zoological Nomenclature](https://en.wikipedia.org/wiki/International_Code_of_Zoological_Nomenclature) |
 
 
@@ -132,3 +132,8 @@ TODO: junior synonym, senior synonym, collective group name, obsolete combinatio
 
 ### Italics
 Higher ranks (family, subfamily, tribe, subtribe) are not italicized, but ranks at genus-level and below should be italicized (genus, subgenus, species, subspecies).
+
+There are few "descriptive rank abbreviations" (I don't know the word for this) like "subsp.", "var." and "sect."  -- meaning "subspecies", "variety" and "section" -- that are found in names from the olden days. These are not written in italics. They are however not used in modern ant taxonomy except when referring to the old name, and all such names have been automatically migrated to new names without the abbreviations (at least I think this is the case). Examples:
+
+- *Acantholepis capensis* var. *canescens*
+- *Acromyrmex balzani* subsp. *myersi*
