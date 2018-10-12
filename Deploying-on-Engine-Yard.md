@@ -125,6 +125,8 @@ ssh deploy@$DB_SERVER "zcat /tmp/$DB_DUMP_FILE | mysql -u root antcat"
 
 ### Switching production environment
 
+* Let Joe know so he's ready to update the AntWeb import script.
+
 #### Copy data to new production db
 
 ```
