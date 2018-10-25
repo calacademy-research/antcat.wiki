@@ -1,5 +1,3 @@
-Work in progress.
-
 ## Database
 
 ### Reference models
@@ -44,13 +42,6 @@ Class | Description
 The "main progression", from the lowest rank and up: `Subspecies` -> `Species` -> `Genus` -> `Tribe` -> `Subfamily` -> `Family`. So, a subspecies has a parent, which is a species, which has a parent... etc.
 
 However, this leaves `Subtribe` and `Subgenus` outside of this "main progression". Subtribes are not used, thus not important, but there are a bunch of subgenera in the database. Subgenera are responsible for keeping track of which genus they belong to, but it stops there; see for example *[Lasius (Acanthomyops)](http://antcat.org/catalog/429164)* -- you can see that it's a subgenus of *Lasius*, but not which genera are included in it. Note that there is a `subgenus_id` field in the `taxa` table, but it's not used (see `Taxon.where.not(subgenus_id: nil).count # => 0`).
-
-Setting the `parent` of a taxon is somewhat confusing because it's currently implemented in more than one way:
-* `#parent=` in the `Taxon` classes
-* `#update_parent` in the `Taxon` classes
-* `#update_parent` in `TaxaController`
-* setting the field directly in the taxon form / other code
-* some `before_filters` setting some fields in some classes
 
 Ranks that are not used in AntCat: species group, genus group, species complex, and order.
 
