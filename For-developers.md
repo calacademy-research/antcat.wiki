@@ -54,53 +54,6 @@ Setting the `parent` of a taxon is somewhat confusing because it's currently imp
 
 Ranks that are not used in AntCat: species group, genus group, species complex, and order.
 
-### The "virtual" Taxt model
-
-A "taxt" (possibly short for "Taxonomic Text") is a taxonomic entry that looks something like this: `"Section designated to include tribes {tax 429361}"`. This particular example is from the first part of the `headline_notes_taxt` belonging to http://www.antcat.org/catalog/429031. But there is no "Taxt" model -- all taxt fields are plain text fields spread out in multiple tables.
-
-See this snippet from `lib/antcat_rake_utils.rb` for all models with taxt fields:
-
-```
-# model / field(s)
-models = {
-  ReferenceSection => ['references_taxt',
-                       'title_taxt',
-                       'subtitle_taxt'],
-  TaxonHistoryItem => ['taxt'],
-  Taxon            => ['headline_notes_taxt',
-                       'type_taxt',
-                       'genus_species_header_notes_taxt'],
-  Citation         => ['notes_taxt']
-}
-```
-
-The taxt items are then parsed by the class `TaxtConverter` (in `lib/taxt_converter.rb`).
-
-Example:
-```
-# Find first non blank/nil `headline_notes_taxt`, which looks
-# something like this: "Section designated to include tribes {tax 429361}"
-headline = Taxon.where.not(headline_notes_taxt: ["", nil]).first.headline_notes_taxt 
-
-# Parse, include links
-TaxtConverter[headline].to_html # "Section designated to include tribes <a href=\"/catalog/429361\">Melophorini</a>" 
-
-# or just resolve taxon names without including links
-TaxtConverter[headline].to_text # "Section designated to include tribes Melophorini."
-```
-
-As you can see in the example, "`{tax 429361}`" refers to a taxon (not another taxt item!). Here are all tags:
-
-Tag | Model | Example | Expanded example (`TaxtConverter#to_html`)
---- | --- | --- | ---
-`tax` | `Taxon` | `{tax 507230}` | `"<a href=\"/catalog/507230\"><i>Colobopsis equus</i></a>" >`
-`nam` | `Name` | `{nam 215455}` | `"<i>Colobopsis aurelianus</i>">`
-`ref` | `Reference` | `{ref 142934}` | `"<span class=\"reference_key_and_expansion\""> ...`
-
-There's also support for `/{epi (\w+)}/` (presumably epithet) and `"{? #{string}}"`, but I don't know what they do.
-
-Converting all this to a proper model has been on the TODO for ages, but this is how it works at the moment.
-
 ## Language
 ### Uncountable/irregular nouns
 
