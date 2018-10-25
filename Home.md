@@ -26,7 +26,6 @@ All wiki pages are linked in the sidebar; listed here by topic:
 * [[For developers]] - about the database models, ant glossary, etc
 * [Installation instructions](https://github.com/calacademy-research/antcat/blob/master/INSTALL.md)
 * [Change log (not user-friendly)](https://github.com/calacademy-research/antcat/blob/master/CHANGES.md)
-* [Issue thread](https://github.com/calacademy-research/antcat/issues/6) for collecting database maintenance scripts
 * [API docs](http://antcat.org/swagger-ui)
 * [[Deploying on Engine Yard]]
 * [[Exporting data to AntWeb]] 
