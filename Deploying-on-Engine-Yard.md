@@ -1,5 +1,5 @@
 * Login here: https://cloud.engineyard.com/
-* Add your `ssh` key if it's the first time.
+* Add your `ssh` key if it's the first time (and click "Apply" next to "Snapshot" and "Terminate").
 
 ---
 
