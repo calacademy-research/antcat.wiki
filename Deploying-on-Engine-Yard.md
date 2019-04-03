@@ -24,7 +24,7 @@
 - [ ] Merge to `master`
 - [ ] Tag release
 - [ ] Deploy to live
-- [ ] Run data migrations if required
+- [ ] Other things to not forget (run data migrations, invalidate reference caches)
 - [ ] Make sure Solr is working ([test reference](http://antcat.org/references/143068/edit))
 - [ ] Add site notice
 - [ ] GitHub cleanup (close issues etc)
