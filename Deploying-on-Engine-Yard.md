@@ -36,7 +36,7 @@ Site notice draft
 
 ---
 
-Title (AntCat Z.z.z)
+Title (AntCat 3.0.z)
 
 ##### Changes and new features
 
