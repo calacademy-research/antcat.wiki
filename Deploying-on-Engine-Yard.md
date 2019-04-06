@@ -36,7 +36,7 @@ Site notice draft
 
 ---
 
-Title (AntCat 3.0.z)
+Title (AntCat 3.0.1z)
 
 ##### Changes and new features
 
@@ -56,24 +56,6 @@ Title (AntCat 3.0.z)
 
 ---
 
-### Spin up a new instance
-* Boot indle machine (`t2_1` or `t2_2`)
-* Boot button --> `Custom Configuration radio option`
-
-##### Application Instance
-* Number of instances to add: `2`
-* Instance size: `t2.small - General Purpose (T2) Small`
-
-##### Database
-* Database EBS Volumes will not be encrypted
-* Instance size: `t2.small - General Purpose (T2) Small`
-
-##### Other
-* Then pretty much leave most things alone
-* Click Boot-ish and wait ~25 minutes
-
----
-
 ### Solr
 ##### Start/reindex Solr
 This is required after deploying on a new instance. You need to do this on both application servers, since the Solrs does not share any files (it's on the TODO to setup a symlinked subdir).
@@ -84,7 +66,7 @@ RAILS_ENV=production bundle exec rake sunspot:solr:start
 RAILS_ENV=production bundle exec rake sunspot:solr:reindex
 
 # Or:
-/data/antcat/current/script/restart_and_reindex_solr prod
+/data/antcat/current/bin/restart_and_reindex_solr prod
 ```
 
 If autocompletion in the reference search box doesn't work, then you probably need to start Solr. Usually it's not required to start/reindex Solr after re-deploying, but sometimes Solr's pid files become stale. When this happens, reference autocompletion may work, but saving references (will makes Solr index/reindex them) will not work.
