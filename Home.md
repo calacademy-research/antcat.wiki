@@ -10,10 +10,6 @@ All wiki pages are linked in the sidebar; listed here by topic:
 * [[Adding a new taxon]]
 * [[Adding a taxonomic history entry]]
 * [[Bibliography editing guidelines]]
-* [[Known issues]]
-
-###### Catalog maintenance
-* [[Editing tooltips]]
 
 ##### Misc
 * [[A few tips]] (old)
