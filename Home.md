@@ -13,4 +13,4 @@
 * [[Deploying on Engine Yard]]
 * [[Exporting data to AntWeb]] 
 * [New Relic](https://rpm.newrelic.com/accounts/897394/applications)
-* [[Scripts]] 
+* [[Script template]] (for the activity feed)
