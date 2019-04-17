@@ -40,18 +40,18 @@ Title (AntCat 3.0.1z)
 
 ##### Changes and new features
 
-* Zzz (%github)
-* Zzz (%github)
-* Zzz (%github)
+* Zzz (%github6)
+* Zzz (%github6)
+* Zzz (%github6)
 
 ##### New database scripts
 
-* [zzz](/database_scripts/zzz) (%github)
+* [zzz](/database_scripts/zzz) (%github6)
 
 
 ##### Tech changes
 
-* Zzz (%github)
+* "3.0.1z-tweaks" (%github6)
 ```
 
 ---
