@@ -36,7 +36,7 @@ Site notice draft
 
 ---
 
-Title (AntCat 3.0.1z)
+Title (AntCat 3.0.2z)
 
 ##### Changes and new features
 
@@ -51,7 +51,7 @@ Title (AntCat 3.0.1z)
 
 ##### Tech changes
 
-* "3.0.1z-tweaks" (%github6)
+* "3.0.2z-tweaks" (%github6)
 ```
 
 ---
