@@ -11,6 +11,9 @@ Activity.execute_script_activity jonkerz, "Edit summary here, see %github123"
 antcat_bot = User.find 62
 PaperTrail.whodunnit = antcat_bot.id
 
+# For the activity feed
+User.current = antcat_bot
+
 # Script here
 # ```
 ```
