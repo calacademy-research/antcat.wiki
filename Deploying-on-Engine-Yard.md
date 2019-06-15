@@ -91,10 +91,23 @@ How to fix `WARNING: POSSIBLE DNS SPOOFING DETECTED!`:
 
 ### Importing a db dump to staging
 
-Download db dump and set env variables:
+Download db dump from database backups (dumped once per day) and set env variables:
 ```sh
 DB_SERVER=.....compute.amazonaws.com
 DB_DUMP_FILE=......sql.gz
+```
+or manually trigger dump:
+
+```sh
+# Remote
+NOW=$(date +"%Y-%m-%dT%H-%M-%S")
+DB_DUMP_FILE="antcat.$NOW.sql"
+mysqldump -u deploy -p antcat > "/tmp/$DB_DUMP_FILE"
+gzip "/tmp/$DB_DUMP_FILE"
+echo "dumped to /tmp/$DB_DUMP_FILE.gz"
+
+# If you also wan to to keep a backup file. Run on local:
+scp deploy@ec2-54-68-32-9.us-west-2.compute.amazonaws.com://tmp/antcat.2019-06-15T17-34-18.sql.gz .
 ```
 
 Upload and extract; drop database, re-create it and import the dump:
