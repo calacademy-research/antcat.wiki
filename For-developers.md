@@ -7,7 +7,7 @@ Name | Description
 `BookReference` | A book reference.
 `NestedReference` | A reference that is part of a larger work (nested in it), such as a book or article. All nested references have a `nesting_reference_id`, that points to the parent (the larger work). The other side of the association is called `nestees`.
 `UnknownReference` | Called "Other" in the reference form. This type covers for example online-early articles. References of this type should be migrated by editors to one of the other reference types once possible
-`MissingReference` | Special case. It's not possible to create new missing references via the GUI. These are incomplete references, most of which were created during the initial import of the Bolton files when the reference could not be identified; for example, a protonym may be referenced to "Forel, 1910", but nothing more is known. It is a special case because 1) we want to be able to find incomplete references, and 2) unlike the other types, missing references can be be saved without *eg* year/title.
+`MissingReference` | Special case. It's not possible to create new missing references via the GUI. These are incomplete references, most of which were created during the initial import of the Bolton files when the reference could not be parsed.
 
 ### `Taxon` models
 #### Hierarchy<sup>1</sup>
@@ -67,7 +67,7 @@ Ranks that are not used in AntCat: species group, genus group, species complex, 
 | homonym          | A name for a taxon that is identical in spelling to another name | [Homonym (biology)](https://en.wikipedia.org/wiki/Homonym_(biology)) |
 | synonym          | | [Synonym (taxonomy)#Zoology](https://en.wikipedia.org/wiki/Synonym_(taxonomy)#Zoology) |
 | type locality    | | [Type (biology)#type locality](https://en.wikipedia.org/wiki/Type_(biology)#type_locality) |
-| valid name       | | [Valid name (zoology](https://en.wikipedia.org/wiki/Valid_name_(zoology)) |
+| valid name       | | [Valid name (zoology)](https://en.wikipedia.org/wiki/Valid_name_(zoology)) |
 | ICZN             | International Code of Zoological Nomenclature | [International Code of Zoological Nomenclature](https://en.wikipedia.org/wiki/International_Code_of_Zoological_Nomenclature) |
 
 
