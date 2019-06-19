@@ -1,3 +1,5 @@
+**TODO: Old page, see what we want to do here**
+
 Presume you have a new paper or found an old paper and want to upload it to AntCat and add "new" nomenclatural changes to AntCat (i.e. new synonymies, new combinations, new homonymies, and so on). You will have to add those changes to the taxonomic history of a name. To do this, do the following:
 
 1. Find out if the reference you will use is already in AntCat (search for that under references).If it is already in AntCat. Go to step 2. If it is not in AntCat, insert it (see Bibliography editing guidelines), and go to step 3.
