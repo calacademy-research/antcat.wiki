@@ -1,8 +1,6 @@
 ## For editors
-#### Help pages
-* [[Adding a new taxon]]
-* [[Adding a taxonomic history entry]]
-* [[Bibliography editing guidelines]]
+
+*See [Wiki pages on AntCat](http://antcat.org/wiki_pages)*
 
 ***
 
