@@ -1,3 +1,5 @@
+**TODO: Old page, see what we want to do here**
+
 Presume you have a new paper or found an old paper and want to upload it to AntCat and add new taxonomic actions. To do this, do the following:
 
 1. Find out if the reference is already in AntCat by searching for the paper in the references section [references section](http://antcat.org/references).
