@@ -1,5 +1,3 @@
-This page is work in progress.
-
 ### Contributing to the catalog
 See [New contributors' help page](http://antcat.org/wiki_pages/1) on antcat.org
 
