@@ -1,7 +1,7 @@
 This page is work in progress.
 
 ### Contributing to the catalog
-Talk to Brian or Flávia.
+See [New contributors' help page](http://antcat.org/wiki_pages/1) on antcat.org
 
 ### Contributing code
 1. Read this:
