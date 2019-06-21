@@ -36,22 +36,22 @@ Site notice draft
 
 ---
 
-Title (AntCat 3.1.999)
+Title (AntCat 3.2.)
 
 ##### Changes and new features
 
-* Zzz (%github 999)
-* Zzz (%github 999)
-* Zzz (%github 999)
+* Zzz (%github)
+* Zzz (%github)
+* Zzz (%github)
 
 ##### Database scripts
 
-* [zzz](/database_scripts/zzz) (%github7)
+* [zzz](/database_scripts/zzz) (%github)
 
 
 ##### Tech changes
 
-* "3.1.999-tweaks" (%github999)
+* "3.2.-tweaks" (%github)
 ```
 
 ---
