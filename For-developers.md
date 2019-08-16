@@ -66,7 +66,7 @@ Ranks that are not used in AntCat: species group, genus group, species complex, 
 | *incertae sedis* | [Latin for "of uncertain placement"], denotes taxa whose relationship with others is unknown or undecided | [*Incertae sedis*](https://en.wikipedia.org/wiki/Incertae_sedis) |
 | homonym          | A name for a taxon that is identical in spelling to another name | [Homonym (biology)](https://en.wikipedia.org/wiki/Homonym_(biology)) |
 | synonym          | | [Synonym (taxonomy)#Zoology](https://en.wikipedia.org/wiki/Synonym_(taxonomy)#Zoology) |
-| type locality    | | [Type (biology)#type locality](https://en.wikipedia.org/wiki/Type_(biology)#type_locality) |
+| type locality    | The geographical location where a type specimen was originally found | [Type (biology)#type locality](https://en.wikipedia.org/wiki/Type_(biology)#type_locality) |
 | valid name       | | [Valid name (zoology)](https://en.wikipedia.org/wiki/Valid_name_(zoology)) |
 | ICZN             | International Code of Zoological Nomenclature | [International Code of Zoological Nomenclature](https://en.wikipedia.org/wiki/International_Code_of_Zoological_Nomenclature) |
 
