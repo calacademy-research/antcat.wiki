@@ -66,7 +66,7 @@ RAILS_ENV=production bundle exec rake sunspot:solr:start
 RAILS_ENV=production bundle exec rake sunspot:solr:reindex
 
 # Or:
-/data/antcat/current/bin/restart_and_reindex_solr prod
+/data/antcat/current/script/solr/restart_and_reindex prod
 ```
 
 If autocompletion in the reference search box doesn't work, then you probably need to start Solr. Usually it's not required to start/reindex Solr after re-deploying, but sometimes Solr's pid files become stale. When this happens, reference autocompletion may work, but saving references (will makes Solr index/reindex them) will not work.
