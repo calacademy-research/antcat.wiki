@@ -14,5 +14,6 @@ end
 PaperTrail.request.whodunnit = antcat_bot.id
 
 # Script here
+# .create_activity :update, antcat_bot, edit_summary: "see %github999"
 # ```
 ```
