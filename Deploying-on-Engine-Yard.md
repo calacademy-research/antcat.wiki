@@ -24,9 +24,10 @@
 - [ ] Merge to `master`
 - [ ] Tag release
 - [ ] Deploy to live
+- [ ] Add site notice
+
 - [ ] Other things to not forget (run data migrations, invalidate reference caches)
 - [ ] Make sure Solr is working ([test reference](http://antcat.org/references/143068/edit))
-- [ ] Add site notice
 - [ ] GitHub cleanup (close issues etc)
 ```
 
@@ -46,7 +47,7 @@ Title (AntCat 3.2.)
 
 ##### Database scripts
 
-* [zzz](/database_scripts/zzz) (%github)
+* %dbscript:Name
 
 
 ##### Tech changes
