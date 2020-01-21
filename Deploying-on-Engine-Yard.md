@@ -37,7 +37,7 @@ Site notice draft
 
 ---
 
-Title (AntCat 3.2.)
+Title (AntCat 3.3.)
 
 ##### Changes and new features
 
@@ -45,14 +45,14 @@ Title (AntCat 3.2.)
 * Zzz (%github)
 * Zzz (%github)
 
-##### Database scripts
+##### New database scripts
 
 * %dbscript:Name
 
 
-##### Tech changes
+##### Grab bag changes
 
-* "3.2.-tweaks" (%github)
+* "3.3.-tweaks" (%github)
 ```
 
 ---
