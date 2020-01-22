@@ -18,10 +18,11 @@
 
 #### TODO checklist suitable for PRs
 ```
-##### TODO
 - [ ] Download db dump
 - [ ] Draft site notice
 - [ ] Merge to `master`
+
+##### TODO
 - [ ] Tag release
 - [ ] Deploy to live
 - [ ] Add site notice
