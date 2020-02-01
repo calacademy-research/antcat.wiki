@@ -7,7 +7,7 @@
 #### Before deploying
 * Recommended: save a db dump (click on the active instance, "Database backups").
 * Spin up a new instance for testing the new release.
-* Tag the release (because it's shown on the about page).
+* Create release (because it's shown on the about page).
 
 #### After deploying
 * Run data migrations if required (`bundle exec rake data:migrate`)
@@ -23,7 +23,7 @@
 - [ ] Merge to `master`
 
 ##### TODO
-- [ ] Tag release
+- [ ] Create release
 - [ ] Deploy to live
 - [ ] Add site notice
 
