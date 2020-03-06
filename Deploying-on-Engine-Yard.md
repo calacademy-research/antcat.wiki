@@ -101,24 +101,27 @@ DB_DUMP_FILE=......sql.gz
 or manually trigger dump:
 
 ```sh
-# Remote
+# Remote.
 NOW=$(date +"%Y-%m-%dT%H-%M-%S")
-DB_DUMP_FILE="antcat.$NOW.sql"
-mysqldump -u deploy antcat > "/tmp/$DB_DUMP_FILE"
+DB_DUMP_FILE="antcat.${NOW}.sql"
+mysqldump -u deploy antcat > "/tmp/${DB_DUMP_FILE}"
 gzip "/tmp/$DB_DUMP_FILE"
-echo "dumped to /tmp/$DB_DUMP_FILE.gz"
-
-# If you also wan to to keep a backup file. Run on local:
-scp deploy@ec2-54-68-32-9.us-west-2.compute.amazonaws.com://tmp/antcat.2019-06-15T17-34-18.sql.gz .
+echo "Dumped to /tmp/${DB_DUMP_FILE}.gz"
+echo "Run locally to set ENV variable:"
+echo "DB_DUMP_FILE=\"${DB_DUMP_FILE}.gz\""
 ```
 
-Upload and extract; drop database, re-create it and import the dump:
+Download and import:
 ```sh
-scp $DB_DUMP_FILE deploy@$DB_SERVER:/tmp
+# Locally.
+scp -o StrictHostKeyChecking=no deploy@antcat.org:/tmp/antcat.2020-03-06T21-01-57.sql.gz .
 
-ssh deploy@$DB_SERVER 'mysql -u root -e "DROP DATABASE antcat;"'
-ssh deploy@$DB_SERVER 'mysql -u root -e "CREATE DATABASE antcat;"'
-ssh deploy@$DB_SERVER "zcat /tmp/$DB_DUMP_FILE | mysql -u root antcat"
+DB_SERVER_THAT_WILL_BE_DROPPED="ec2-35-165-205-57.us-west-2.compute.amazonaws.com" # Make sure it's not production!!!
+scp $DB_DUMP_FILE deploy@$DB_SERVER_THAT_WILL_BE_DROPPED:/tmp # From local to other remote.
+
+ssh -o StrictHostKeyChecking=no deploy@$DB_SERVER_THAT_WILL_BE_DROPPED 'mysql -u root -e "DROP DATABASE antcat;"'
+ssh -o StrictHostKeyChecking=no deploy@$DB_SERVER_THAT_WILL_BE_DROPPED 'mysql -u root -e "CREATE DATABASE antcat;"'
+ssh -o StrictHostKeyChecking=no deploy@$DB_SERVER_THAT_WILL_BE_DROPPED "zcat /tmp/$DB_DUMP_FILE | mysql -u root antcat"
 ```
 
 ### Switching production environment
