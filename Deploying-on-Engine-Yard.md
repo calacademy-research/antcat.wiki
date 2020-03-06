@@ -104,7 +104,7 @@ or manually trigger dump:
 # Remote
 NOW=$(date +"%Y-%m-%dT%H-%M-%S")
 DB_DUMP_FILE="antcat.$NOW.sql"
-mysqldump -u deploy -p antcat > "/tmp/$DB_DUMP_FILE"
+mysqldump -u deploy antcat > "/tmp/$DB_DUMP_FILE"
 gzip "/tmp/$DB_DUMP_FILE"
 echo "dumped to /tmp/$DB_DUMP_FILE.gz"
 
