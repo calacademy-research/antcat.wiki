@@ -16,46 +16,6 @@
 * Migrate the IP address to the new instance if you decide to use the second instance instead of re-deploying to the current.
 * Terminate instance after testing/switching to a new instance.
 
-#### TODO checklist suitable for PRs
-```
-- [ ] Download db dump
-- [ ] Draft site notice
-- [ ] Merge to `master`
-
-##### TODO
-- [ ] Create release
-- [ ] Deploy to live
-- [ ] Add site notice
-
-- [ ] Other things to not forget (run data migrations, invalidate reference caches)
-- [ ] Make sure Solr is working ([test reference](http://antcat.org/references/143068/edit))
-- [ ] GitHub cleanup (close issues etc)
-```
-
-#### Site notice draft template
-```
-Site notice draft
-
----
-
-Title (AntCat 3.3.)
-
-##### Changes and new features
-
-* Zzz (%github)
-* Zzz (%github)
-* Zzz (%github)
-
-##### New database scripts
-
-* %dbscript:Name
-
-
-##### Grab bag changes
-
-* "3.3.-tweaks" (%github)
-```
-
 ---
 
 ### Solr
