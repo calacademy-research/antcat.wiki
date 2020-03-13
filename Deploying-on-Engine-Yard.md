@@ -4,13 +4,7 @@
 ---
 
 ### Checklist
-#### Before deploying
-* Recommended: save a db dump (click on the active instance, "Database backups").
-* Spin up a new instance for testing the new release.
-* Create release (because it's shown on the about page).
-
 #### After deploying
-* Run data migrations if required (`bundle exec rake data:migrate`)
 * Make sure Solr is working.
 * Create and publish a site notice for the release.
 * Migrate the IP address to the new instance if you decide to use the second instance instead of re-deploying to the current.
@@ -74,31 +68,15 @@ echo "DB_DUMP_FILE=\"${DB_DUMP_FILE}.gz\""
 Download and import:
 ```sh
 # Locally.
-scp -o StrictHostKeyChecking=no deploy@antcat.org:/tmp/antcat.2020-03-06T21-01-57.sql.gz .
+scp -o StrictHostKeyChecking=no deploy@antcat.org:/tmp/$DB_DUMP_FILE .
 
-DB_SERVER_THAT_WILL_BE_DROPPED="ec2-35-165-205-57.us-west-2.compute.amazonaws.com" # Make sure it's not production!!!
+DB_SERVER_THAT_WILL_BE_DROPPED="zzzzzzzzzzzzzz.us-west-2.compute.amazonaws.com" # Make sure it's not production!!!
 scp $DB_DUMP_FILE deploy@$DB_SERVER_THAT_WILL_BE_DROPPED:/tmp # From local to other remote.
 
 ssh -o StrictHostKeyChecking=no deploy@$DB_SERVER_THAT_WILL_BE_DROPPED 'mysql -u root -e "DROP DATABASE antcat;"'
 ssh -o StrictHostKeyChecking=no deploy@$DB_SERVER_THAT_WILL_BE_DROPPED 'mysql -u root -e "CREATE DATABASE antcat;"'
 ssh -o StrictHostKeyChecking=no deploy@$DB_SERVER_THAT_WILL_BE_DROPPED "zcat /tmp/$DB_DUMP_FILE | mysql -u root antcat"
 ```
-
-### Switching production environment
-
-* Let Joe know so he's ready to update the AntWeb import script.
-
-#### Copy data to new production db
-
-```
-# ...
-```
-
-#### Put up maintenance page
-
-* 'Select Maintenance Action': 'Enable Maintenance Mode'
-* 'Select Application for Maintenance': 'All Applications in Environment'
-* Click 'Update'
 
 #### Migrate IP
 
