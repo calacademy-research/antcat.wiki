@@ -78,6 +78,9 @@ ssh -o StrictHostKeyChecking=no deploy@$DB_SERVER_THAT_WILL_BE_DROPPED 'mysql -u
 ssh -o StrictHostKeyChecking=no deploy@$DB_SERVER_THAT_WILL_BE_DROPPED "zcat /tmp/$DB_DUMP_FILE | mysql -u root antcat"
 ```
 
+#### Update `config/settings/production.yml`
+`scp config/settings/production.yml deploy@antcat.org:/data/antcat/shared/config/settings/production.yml`
+
 #### Migrate IP
 
 From the Engine Yard Dashboard: 'Tools' -> 'IP Addresses' -> 'IP Migration Assistant'
