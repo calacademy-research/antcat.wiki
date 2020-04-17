@@ -4,19 +4,16 @@ Like these: https://github.com/calacademy-research/antcat/issues?utf8=%E2%9C%93&
 - [ ] Run script
 
 ```ruby
+EDIT_SUMMARY = 'Description here, see %github999'
+ANTCATBOT = User.find_by!(name: 'AntCatBot')
+
 # For activities and PaperTrail.
 RequestStore.store[:current_request_uuid] = SecureRandom.uuid
-
-jonkerz = User.find(60)
-Activity.execute_script_activity jonkerz, "Edit summary here, see %github123"
-
-# For PaperTrail
-def antcat_bot
-  @antcat_bot ||= User.find(62)
-end
-PaperTrail.request.whodunnit = antcat_bot.id
+PaperTrail.request.whodunnit = ANTCATBOT.id
 
 # Script here
-# .create_activity :update, antcat_bot, edit_summary: "see %github999"
+# .create_activity :update, ANTCATBOT, edit_summary: EDIT_SUMMARY
 # ```
+
+Activity.execute_script_activity User.find_by!(name: 'Fredrik Palmkron'), EDIT_SUMMARY
 ```
