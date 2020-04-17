@@ -13,7 +13,20 @@ PaperTrail.request.whodunnit = ANTCATBOT.id
 
 # Script here
 # .create_activity :update, ANTCATBOT, edit_summary: EDIT_SUMMARY
-# ```
 
 Activity.execute_script_activity User.find_by!(name: 'Fredrik Palmkron'), EDIT_SUMMARY
 ```
+
+---
+
+<details><summary>Output</summary>
+<p>
+
+
+```ruby
+
+
+```
+
+</p>
+</details>
