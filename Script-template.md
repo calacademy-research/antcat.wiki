@@ -30,3 +30,17 @@ Activity.execute_script_activity User.find_by!(name: 'Fredrik Palmkron'), EDIT_S
 
 </p>
 </details>
+
+
+
+<details><summary>Script</summary>
+<p>
+
+
+```ruby
+
+
+```
+
+</p>
+</details>
