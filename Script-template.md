@@ -44,3 +44,22 @@ Activity.execute_script_activity User.find_by!(name: 'Fredrik Palmkron'), EDIT_S
 
 </p>
 </details>
+
+
+
+
+
+
+- [ ] Run batch - 
+
+<details><summary>Batch</summary>
+<p>
+
+
+```ruby
+
+
+```
+
+</p>
+</details>
