@@ -46,6 +46,19 @@ Activity.execute_script_activity User.find_by!(name: 'Fredrik Palmkron'), EDIT_S
 </details>
 
 
+---
+
+
+
+<details><summary>Script</summary>
+<p>
+
+
+
+</p>
+</details>
+
+
 
 
 
