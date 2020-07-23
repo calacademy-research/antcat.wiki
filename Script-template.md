@@ -32,6 +32,7 @@ Activity.execute_script_activity User.find_by!(name: 'Fredrik Palmkron'), EDIT_S
 </details>
 
 
+- [ ] Run script
 
 <details><summary>Script</summary>
 <p>
