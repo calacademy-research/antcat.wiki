@@ -3,6 +3,9 @@ Like these: https://github.com/calacademy-research/antcat/issues?utf8=%E2%9C%93&
 ```
 - [ ] Run script
 
+<details><summary>Script</summary>
+<p>
+
 ```ruby
 EDIT_SUMMARY = 'Description here, see %github999'
 ANTCATBOT = User.find_by!(name: 'AntCatBot')
@@ -16,6 +19,9 @@ PaperTrail.request.whodunnit = ANTCATBOT.id
 
 Activity.execute_script_activity User.find_by!(name: 'Fredrik Palmkron'), EDIT_SUMMARY
 ```
+
+</p>
+</details>
 
 ---
 
