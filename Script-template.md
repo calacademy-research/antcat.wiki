@@ -4,7 +4,7 @@ Like these: https://github.com/calacademy-research/antcat/issues?utf8=%E2%9C%93&
 
 - [ ] Run script
 
-<details><summary>Script</summary>
+<details><summary>Batch </summary>
 <p>
 
 ```ruby
