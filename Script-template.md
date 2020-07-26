@@ -1,6 +1,30 @@
 Like these: https://github.com/calacademy-research/antcat/issues?utf8=%E2%9C%93&q=label%3Ascript+
 
 ```
+
+- [ ] Run script
+
+<details><summary>Script</summary>
+<p>
+
+```ruby
+
+
+
+
+```
+
+</p>
+</details>
+
+
+
+
+
+-------
+
+
+
 - [ ] Run script
 
 <details><summary>Script</summary>
