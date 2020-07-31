@@ -34,11 +34,9 @@ Like these: https://github.com/calacademy-research/antcat/issues?utf8=%E2%9C%93&
 EDIT_SUMMARY = 'Description here, see %github999'
 ANTCATBOT = User.find_by!(name: 'AntCatBot')
 
-# For activities and PaperTrail.
 RequestStore.store[:current_request_uuid] = SecureRandom.uuid
 PaperTrail.request.whodunnit = ANTCATBOT.id
 
-# Script here
 # .create_activity :update, ANTCATBOT, edit_summary: EDIT_SUMMARY
 
 Activity.execute_script_activity User.find_by!(name: 'Fredrik Palmkron'), EDIT_SUMMARY
