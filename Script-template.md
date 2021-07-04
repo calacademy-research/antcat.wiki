@@ -2,28 +2,6 @@ Like these: https://github.com/calacademy-research/antcat/issues?utf8=%E2%9C%93&
 
 ```
 
-- [ ] Run script
-
-<details><summary>Batch </summary>
-<p>
-
-```ruby
-
-
-
-
-```
-
-</p>
-</details>
-
-
-
-
-
--------
-
-
 
 - [ ] Run script
 
@@ -45,7 +23,6 @@ Activity.execute_script_activity User.find_by!(name: 'Fredrik Palmkron'), EDIT_S
 </p>
 </details>
 
----
 
 <details><summary>Output</summary>
 <p>
@@ -58,6 +35,15 @@ Activity.execute_script_activity User.find_by!(name: 'Fredrik Palmkron'), EDIT_S
 
 </p>
 </details>
+
+
+
+
+
+
+
+
+
 
 
 - [ ] Run script
