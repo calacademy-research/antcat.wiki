@@ -1,5 +1,5 @@
 ### Contributing to the catalog
-See [New contributors' help page](http://antcat.org/wiki_pages/1) on antcat.org
+See [New contributors' help page](https://antcat.org/wiki/1) on antcat.org
 
 ### Contributing code
 1. Read this:
