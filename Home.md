@@ -1,6 +1,6 @@
 ## For editors
 
-*See [Wiki pages on AntCat](http://antcat.org/wiki)*
+*See the [wiki on antcat.org](http://antcat.org/wiki)*
 
 ***
 
