@@ -1,13 +1,10 @@
-## Database
+# :warning: Warning: outdated content :warning:
 
-### Reference models
-Name | Description
---- | ---
-`ArticleReference` | A journal article reference.
-`BookReference` | A book reference.
-`NestedReference` | A reference that is part of a larger work (nested in it), such as a book or article. All nested references have a `nesting_reference_id`, that points to the parent (the larger work). The other side of the association is called `nestees`.
-`UnknownReference` | Called "Other" in the reference form. This type covers for example online-early articles. References of this type should be migrated by editors to one of the other reference types once possible
-`MissingReference` | Special case. It's not possible to create new missing references via the GUI. These are incomplete references, which were created during the initial import of the Bolton files when the reference could not be parsed.
+See the [wiki on antcat.org](http://antcat.org/wiki) instead
+
+---
+
+## Database
 
 ### `Taxon` models
 #### Hierarchy<sup>1</sup>
@@ -25,7 +22,7 @@ Name | Description
 
 <sub><sup>1</sup> indentation indicates subclassing</sub>
 
-<sub><sup>2</sup> abstract class (or rather "abstract-ish", since it's not enforced by the code)</sub>
+<sub><sup>2</sup> abstract class
 
 <sub><sup>3</sup> outside of the "main progression"</sub>
 
@@ -34,16 +31,13 @@ Class | Description
 --- | ---
 `Taxon` | The main class. All taxa at all different levels are saved in the `taxa` table, using Single Table Inheritance (STI).
 `Family` | There's only a single family (Formicidae) in AntCat / ant taxonomy; parts of the code relies on hardcoded values to make this class work. 99% of all taxa in AntCat belong to this family, exceptions include for example *[Syntaphus](http://antcat.org/catalog/429022)* (family Braconidae), which is stored in the database with the `status` "excluded from Formicidae". (TODO explain `family_id: nil` / `incertae_sedis_in`)
-`Subtribe` | This subclass is currently not used; it is only implemented to accompany `SubtribeName`, of which there are a handful references to in taxt items.
-`GenusGroupTaxon` | Superclass of `Genus` and `Subgenus`, not to be confused with "species group" as used in taxonomy.
-`SpeciesGroupTaxon` | Superclass of `Species` and `Subspecies`, not to be confused with "species group" as used in taxonomy.
+`Subtribe` | ...
+
 
 #### Main progression / parent taxon
 The "main progression", from the lowest rank and up: `Subspecies` -> `Species` -> `Genus` -> `Tribe` -> `Subfamily` -> `Family`. So, a subspecies has a parent, which is a species, which has a parent... etc.
 
-However, this leaves `Subtribe` and `Subgenus` outside of this "main progression". Subtribes are not used, thus not important, but there are a bunch of subgenera in the database. Subgenera are responsible for keeping track of which genus they belong to, but it stops there; see for example *[Lasius (Acanthomyops)](http://antcat.org/catalog/429164)* – you can see that it's a subgenus of *Lasius*, but not which genera are included in it. Note that there is a `subgenus_id` field in the `taxa` table, but it's not used (see `Taxon.where.not(subgenus_id: nil).count # => 0`).
-
-Ranks that are not used in AntCat: species group, genus group, species complex, and order.
+However, this leaves `Subtribe` and `Subgenus` outside of this "main progression"..... TODO
 
 ## Language
 ### Uncountable/irregular nouns
@@ -84,19 +78,4 @@ There are few "descriptive rank abbreviations" (I don't know the word for this) 
 
 ### Forms
 
-* [alate](https://en.wikipedia.org/wiki/Alate) = winged
-* dealate = without wings
-* [ergatoid](https://en.wikipedia.org/wiki/Ergatoid) = wingless reproductive adult ant, anatomically intermediate in form between workers and winged queens or males
-
-Abreviations | Meaning
---- | ---
-w. | worker
-q. | queen
-dq. | dealate queen
-aq. | alate queen
-eq.. | ergatoid queen
-m. | male
-l. | larvae
-k. | ??? (maybe karyotype)
-s. | soldier
-q.m. | queen, male
+Moved to https://antcat.org/wiki/5
